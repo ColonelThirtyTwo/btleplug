@@ -11,7 +11,8 @@ pub use crate::corebluetooth::{
 };
 #[cfg(target_os = "android")]
 pub use crate::droidplug::{
-    adapter::Adapter, init, manager::Manager, peripheral::Peripheral, peripheral::PeripheralId,
+    PeripheralId, adapter::Adapter, init, jni, load_java_classes, manager::Manager,
+    peripheral::Peripheral,
 };
 #[cfg(target_os = "windows")]
 pub use crate::winrtble::{
